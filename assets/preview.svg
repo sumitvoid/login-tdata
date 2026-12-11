@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340">
+  <rect width="840" height="340" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="420" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#8b949e">login — TData Terminal UI</text>
+  <line x1="0" y1="38" x2="840" y2="38" stroke="#21262d" stroke-width="1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <text x="24" y="64" fill="#38bdf8">┌──────────────────────────────────────────────────────────────────────────────────┐</text>
+    <text x="24" y="84" fill="#38bdf8">│ <tspan fill="#e6edf3" font-weight="700">SCAN SUMMARY</tspan>  Found: 13  │  Active: <tspan fill="#4ade80">13</tspan>  │  Dead: <tspan fill="#f87171">0</tspan>  │  Clean: <tspan fill="#4ade80">10</tspan>  │  Temp: <tspan fill="#facc15">2</tspan>  │  Spam: <tspan fill="#f87171">1</tspan> │</text>
+    <text x="24" y="104" fill="#38bdf8">├──────────────────────────────────────────────────────────────────────────────────┤</text>
+    <text x="24" y="124" fill="#38bdf8">│ <tspan fill="#e6edf3" font-weight="700">ACTIVE TDATA ACCOUNTS (13)</tspan>                                                       │</text>
+    <text x="24" y="144" fill="#38bdf8">├──────────────────────────────────────────────────────────────────────────────────┤</text>
+    <text x="24" y="168" fill="#38bdf8">│ <tspan fill="#60a5fa" font-weight="700">&gt; +919140305657</tspan>    <tspan fill="#e6edf3">🇮🇳 INDIA</tspan>                                              <tspan fill="#4ade80" font-weight="700">CLEAN</tspan> │</text>
+    <text x="24" y="190" fill="#38bdf8">│   <tspan fill="#e6edf3">+14695044750</tspan>     <tspan fill="#e6edf3">🇺🇸 UNITED STATES</tspan>                                      <tspan fill="#4ade80" font-weight="700">CLEAN</tspan> │</text>
+    <text x="24" y="212" fill="#38bdf8">│   <tspan fill="#e6edf3">+5511959957620</tspan>   <tspan fill="#e6edf3">🇧🇷 BRAZIL</tspan>                                         <tspan fill="#facc15" font-weight="700">TEMP SPAM</tspan> │</text>
+    <text x="24" y="234" fill="#38bdf8">│   <tspan fill="#e6edf3">+33772310185</tspan>     <tspan fill="#e6edf3">🇫🇷 FRANCE</tspan>                                              <tspan fill="#f87171" font-weight="700">SPAM</tspan> │</text>
+    <text x="24" y="274" fill="#38bdf8">├──────────────────────────────────────────────────────────────────────────────────┤</text>
+    <text x="24" y="294" fill="#38bdf8">│ <tspan fill="#8b949e">[↑/↓] Choose   [Enter] Open   [r] Rescan   [q] Quit</tspan>                             │</text>
+    <text x="24" y="314" fill="#38bdf8">└──────────────────────────────────────────────────────────────────────────────────┘</text>
+  </g>
+</svg>

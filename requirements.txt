@@ -1,0 +1,3 @@
+Telethon>=1.36.0
+Telegram-Desktop-decrypter>=1.2
+wcwidth>=0.2.13
